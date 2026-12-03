@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="834" viewBox="0 0 840 834" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect width="840" height="834" fill="#ffffff"/>
+<polyline points="130.0,236.0 130.0,136.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polygon points="130.0,236.0 137.0,226.0 130.0,216.0 123.0,226.0" fill="#222222" stroke="#222222" stroke-width="1.5"/>
+<text x="138.0" y="202.0" font-size="13" font-weight="bold" fill="#b45309">1</text>
+<text x="138.0" y="158.0" font-size="13" font-weight="bold" fill="#b45309">0..1</text>
+<text x="120.0" y="190.0" text-anchor="end" font-size="12" font-style="italic" fill="#555">оплата</text>
+<polyline points="130.0,462.0 130.0,342.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="138.0" y="448.0" font-size="13" font-weight="bold" fill="#b45309">1</text>
+<text x="138.0" y="364.0" font-size="13" font-weight="bold" fill="#b45309">*</text>
+<text x="120.0" y="406.0" text-anchor="end" font-size="12" font-style="italic" fill="#555">заявки</text>
+<polyline points="230.0,286.0 320.0,286.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="248.0" y="278.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">*</text>
+<text x="302.0" y="278.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">1</text>
+<text x="275.0" y="304.0" text-anchor="middle" font-size="12" font-style="italic" fill="#555">выбирает</text>
+<polyline points="420.0,362.0 420.0,462.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="428.0" y="384.0" font-size="13" font-weight="bold" fill="#b45309">1</text>
+<text x="428.0" y="448.0" font-size="13" font-weight="bold" fill="#b45309">*</text>
+<text x="410.0" y="416.0" text-anchor="end" font-size="12" font-style="italic" fill="#555">группы</text>
+<polyline points="320.0,512.0 230.0,512.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<polygon points="320.0,512.0 310.0,505.0 300.0,512.0 310.0,519.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/>
+<text x="282.0" y="504.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">*</text>
+<text x="248.0" y="504.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">*</text>
+<text x="275.0" y="530.0" text-anchor="middle" font-size="12" font-style="italic" fill="#555">слушатели</text>
+<polyline points="610.0,512.0 520.0,512.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="592.0" y="504.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">1</text>
+<text x="538.0" y="504.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#b45309">*</text>
+<text x="565.0" y="530.0" text-anchor="middle" font-size="12" font-style="italic" fill="#555">ведёт</text>
+<polyline points="420.0,568.0 420.0,688.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="428.0" y="590.0" font-size="13" font-weight="bold" fill="#b45309">1</text>
+<text x="428.0" y="674.0" font-size="13" font-weight="bold" fill="#b45309">*</text>
+<text x="410.0" y="632.0" text-anchor="end" font-size="12" font-style="italic" fill="#555">сертификаты</text>
+<rect x="30" y="30" width="200" height="106" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<rect x="30" y="30" width="200" height="30" fill="#dae8fc" stroke="#333333" stroke-width="1.5"/>
+<text x="130.0" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Payment</text>
+<text x="38" y="78" font-size="13" fill="#111">+ amount: decimal</text>
+<text x="38" y="98" font-size="13" fill="#111">+ document: string</text>
+<line x1="30" y1="108" x2="230" y2="108" stroke="#333333" stroke-width="1.5"/>
+<text x="38" y="126" font-size="13" fill="#111">+ confirm()</text>
+<rect x="30" y="236" width="200" height="106" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<rect x="30" y="236" width="200" height="30" fill="#dae8fc" stroke="#333333" stroke-width="1.5"/>
+<text x="130.0" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Application</text>
+<text x="38" y="284" font-size="13" fill="#111">+ createdAt: datetime</text>
+<text x="38" y="304" font-size="13" fill="#111">+ status: string</text>
+<line x1="30" y1="314" x2="230" y2="314" stroke="#333333" stroke-width="1.5"/>
+<text x="38" y="332" font-size="13" fill="#111">+ validate()</text>
+<rect x="320" y="236" width="200" height="126" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<rect x="320" y="236" width="200" height="30" fill="#dae8fc" stroke="#333333" stroke-width="1.5"/>
+<text x="420.0" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Course</text>
+<text x="328" y="284" font-size="13" fill="#111">+ title: string</text>
+<text x="328" y="304" font-size="13" fill="#111">+ price: decimal</text>
+<text x="328" y="324" font-size="13" fill="#111">+ description: string</text>
+<line x1="320" y1="334" x2="520" y2="334" stroke="#333333" stroke-width="1.5"/>
+<text x="328" y="352" font-size="13" fill="#111">+ getInfo()</text>
+<rect x="30" y="462" width="200" height="126" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<rect x="30" y="462" width="200" height="30" fill="#dae8fc" stroke="#333333" stroke-width="1.5"/>
+<text x="130.0" y="482" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Client</text>
+<text x="38" y="510" font-size="13" fill="#111">+ fio: string</text>
+<text x="38" y="530" font-size="13" fill="#111">+ phone: string</text>
+<text x="38" y="550" font-size="13" fill="#111">+ email: string</text>
+<line x1="30" y1="560" x2="230" y2="560" stroke="#333333" stroke-width="1.5"/>
+<text x="38" y="578" font-size="13" fill="#111">+ register()</text>
+<rect x="320" y="462" width="200" height="106" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<rect x="320" y="462" width="200" height="30" fill="#dae8fc" stroke="#333333" stroke-width="1.5"/>
+<text x="420.0" y="482" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Group</text>
+<text x="328" y="510" font-size="13" fill="#111">+ schedule: string</text>
+<text x="328" y="530" font-size="13" fill="#111">+ size: int (6–8)</text>
+<line x1="320" y1="540" x2="520" y2="540" stroke="#333333" stroke-width="1.5"/>
+<text x="328" y="558" font-size="13" fill="#111">+ addListener()</text>
+<rect x="610" y="462" width="200" height="126" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<rect x="610" y="462" width="200" height="30" fill="#dae8fc" stroke="#333333" stroke-width="1.5"/>
+<text x="710.0" y="482" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Manager</text>
+<text x="618" y="510" font-size="13" fill="#111">+ name: string</text>
+<line x1="610" y1="520" x2="810" y2="520" stroke="#333333" stroke-width="1.5"/>
+<text x="618" y="538" font-size="13" fill="#111">+ callClient()</text>
+<text x="618" y="558" font-size="13" fill="#111">+ enroll()</text>
+<text x="618" y="578" font-size="13" fill="#111">+ notify()</text>
+<rect x="320" y="688" width="200" height="106" fill="#ffffff" stroke="#333333" stroke-width="1.5"/>
+<rect x="320" y="688" width="200" height="30" fill="#dae8fc" stroke="#333333" stroke-width="1.5"/>
+<text x="420.0" y="708" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Certificate</text>
+<text x="328" y="736" font-size="13" fill="#111">+ number: string</text>
+<text x="328" y="756" font-size="13" fill="#111">+ issuedAt: date</text>
+<line x1="320" y1="766" x2="520" y2="766" stroke="#333333" stroke-width="1.5"/>
+<text x="328" y="784" font-size="13" fill="#111">+ issue()</text>
+</svg>

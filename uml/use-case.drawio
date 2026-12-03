@@ -1,0 +1,30 @@
+<mxfile host="app.diagrams.net" agent="Claude" version="24.7.0" type="device">
+<diagram id="page1" name="Page-1">
+<mxGraphModel dx="840" dy="590" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="840" pageHeight="590" math="0" shadow="0">
+<root>
+<mxCell id="0"/>
+<mxCell id="1" parent="0"/>
+<mxCell id="b2" value="Языковой портал" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;verticalAlign=top;fontStyle=1;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="170" y="30" width="500" height="520" as="geometry"/></mxCell>
+<mxCell id="uc3" value="Выбрать курс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="200" y="94" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="uc4" value="Записаться на курс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="200" y="214" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="uc5" value="Оплатить курс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="200" y="334" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="uc6" value="Получить сертификат" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="200" y="454" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="uc7" value="Уточнить детали" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="440" y="94" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="uc8" value="Записать на курс" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="440" y="214" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="uc9" value="Вести учёт слушателей и списков групп" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="440" y="334" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="uc10" value="Делать рассылку при переносе или отмене занятий" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#333333;" vertex="1" parent="1"><mxGeometry x="440" y="454" width="200" height="72" as="geometry"/></mxCell>
+<mxCell id="ac11" value="Клиент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="55" y="259" width="30" height="66" as="geometry"/></mxCell>
+<mxCell id="ac12" value="Менеджер" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="755" y="259" width="30" height="66" as="geometry"/></mxCell>
+<mxCell id="e13" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac11" target="uc3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e14" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac11" target="uc4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e15" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac11" target="uc5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e16" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac11" target="uc6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e17" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac12" target="uc7"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e18" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac12" target="uc8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e19" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac12" target="uc9"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e20" style="endArrow=none;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;" edge="1" parent="1" source="ac12" target="uc10"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e21" value="«include»" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#222222;strokeWidth=1.5;fontStyle=2;" edge="1" parent="1" source="uc4" target="uc3"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root>
+</mxGraphModel>
+</diagram>
+</mxfile>

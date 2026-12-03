@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="700" viewBox="0 0 880 700" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+<rect width="880" height="700" fill="#ffffff"/>
+<rect x="170" y="30" width="540" height="640" fill="none" stroke="#333333" stroke-width="1.8"/>
+<text x="440.0" y="54" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">Автошкола «Старт»</text>
+<ellipse cx="330" cy="120" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="330" y="124" text-anchor="middle" font-size="13" fill="#111">Выбрать категорию</text>
+<ellipse cx="330" cy="240" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="330" y="244" text-anchor="middle" font-size="13" fill="#111">Записаться на курс</text>
+<ellipse cx="330" cy="360" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="330" y="364" text-anchor="middle" font-size="13" fill="#111">Оплатить курс в кассе</text>
+<ellipse cx="330" cy="480" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="330" y="484" text-anchor="middle" font-size="13" fill="#111">Получить квитанцию</text>
+<ellipse cx="330" cy="600" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="330" y="596" text-anchor="middle" font-size="13" fill="#111">Получить</text>
+<text x="330" y="612" text-anchor="middle" font-size="13" fill="#111">свидетельство</text>
+<ellipse cx="570" cy="180" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="570" y="176" text-anchor="middle" font-size="13" fill="#111">Составить расписание</text>
+<text x="570" y="192" text-anchor="middle" font-size="13" fill="#111">занятий</text>
+<ellipse cx="570" cy="300" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="570" y="296" text-anchor="middle" font-size="13" fill="#111">Отметить</text>
+<text x="570" y="312" text-anchor="middle" font-size="13" fill="#111">посещаемость</text>
+<ellipse cx="570" cy="420" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="570" y="416" text-anchor="middle" font-size="13" fill="#111">Допустить курсанта к</text>
+<text x="570" y="432" text-anchor="middle" font-size="13" fill="#111">экзамену</text>
+<ellipse cx="570" cy="540" rx="100" ry="36" fill="#fff2cc" stroke="#333333" stroke-width="1.5"/>
+<text x="570" y="536" text-anchor="middle" font-size="13" fill="#111">Выдать</text>
+<text x="570" y="552" text-anchor="middle" font-size="13" fill="#111">свидетельство</text>
+<circle cx="70" cy="330" r="11" fill="#ffffff" stroke="#333333" stroke-width="1.8"/>
+<line x1="70" y1="341" x2="70" y2="372" stroke="#333333" stroke-width="1.8"/>
+<line x1="51" y1="354" x2="89" y2="354" stroke="#333333" stroke-width="1.8"/>
+<line x1="70" y1="372" x2="55" y2="396" stroke="#333333" stroke-width="1.8"/>
+<line x1="70" y1="372" x2="85" y2="396" stroke="#333333" stroke-width="1.8"/>
+<text x="70" y="416" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Клиент</text>
+<circle cx="810" cy="330" r="11" fill="#ffffff" stroke="#333333" stroke-width="1.8"/>
+<line x1="810" y1="341" x2="810" y2="372" stroke="#333333" stroke-width="1.8"/>
+<line x1="791" y1="354" x2="829" y2="354" stroke="#333333" stroke-width="1.8"/>
+<line x1="810" y1="372" x2="795" y2="396" stroke="#333333" stroke-width="1.8"/>
+<line x1="810" y1="372" x2="825" y2="396" stroke="#333333" stroke-width="1.8"/>
+<text x="810" y="416" text-anchor="middle" font-size="14" font-weight="bold" fill="#111">Инструктор</text>
+<line x1="89" y1="354" x2="295.2" y2="153.8" stroke="#222222" stroke-width="1.5"/>
+<line x1="89" y1="354" x2="269.4" y2="268.6" stroke="#222222" stroke-width="1.5"/>
+<line x1="89" y1="354" x2="230.2" y2="357.5" stroke="#222222" stroke-width="1.5"/>
+<line x1="89" y1="354" x2="273.3" y2="450.3" stroke="#222222" stroke-width="1.5"/>
+<line x1="89" y1="354" x2="296.7" y2="566.0" stroke="#222222" stroke-width="1.5"/>
+<line x1="791" y1="354" x2="611.6" y2="212.7" stroke="#222222" stroke-width="1.5"/>
+<line x1="791" y1="354" x2="652.7" y2="320.2" stroke="#222222" stroke-width="1.5"/>
+<line x1="791" y1="354" x2="647.0" y2="397.0" stroke="#222222" stroke-width="1.5"/>
+<line x1="791" y1="354" x2="609.3" y2="506.9" stroke="#222222" stroke-width="1.5"/>
+<line x1="330.0" y1="204.0" x2="330.0" y2="156.0" stroke="#222222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="337.0,169.0 330.0,156.0 323.0,169.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="338.0" y="184.0" font-size="12" font-style="italic" fill="#222">«include»</text>
+<line x1="330.0" y1="396.0" x2="330.0" y2="444.0" stroke="#222222" stroke-width="1.5" stroke-dasharray="7 5"/>
+<polyline points="323.0,431.0 330.0,444.0 337.0,431.0" fill="none" stroke="#222222" stroke-width="1.5"/>
+<text x="338.0" y="424.0" font-size="12" font-style="italic" fill="#222">«include»</text>
+</svg>
