@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Курсы — Языковой портал</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="index.html" class="logo"><i>Aa</i>Языковой портал</a>
+    <nav id="nav">
+      <a href="index.html">Главная</a>
+      <a href="kursy.html" class="act">Курсы</a>
+      <a href="index.html#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#calc" class="btn btn-sm">Записаться</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="pg">
+    <div class="wrap">
+      <span class="tag">Курсы</span>
+      <h1>Выберите свой язык</h1>
+
+      <div class="courses">
+        <article class="course" style="--i:0">
+          <div class="thumb t-purple"><span>Aa</span></div>
+          <div class="cbody">
+            <h3>Английский</h3>
+            <p>Разговорный и деловой, подготовка к экзаменам.</p>
+            <div class="price"><b>от 1 900 ₽</b> <span>/ занятие</span></div>
+            <a class="btn" href="#calc">Записаться</a>
+          </div>
+        </article>
+        <article class="course" style="--i:1">
+          <div class="thumb t-orange"><span>Ää</span></div>
+          <div class="cbody">
+            <h3>Немецкий</h3>
+            <p>С нуля до B2, для учёбы и работы в Германии.</p>
+            <div class="price"><b>от 2 100 ₽</b> <span>/ занятие</span></div>
+            <a class="btn" href="#calc">Записаться</a>
+          </div>
+        </article>
+        <article class="course" style="--i:2">
+          <div class="thumb t-lime"><span>Ñ</span></div>
+          <div class="cbody">
+            <h3>Испанский</h3>
+            <p>Живая речь, путешествия и общение.</p>
+            <div class="price"><b>от 1 800 ₽</b> <span>/ занятие</span></div>
+            <a class="btn" href="#calc">Записаться</a>
+          </div>
+        </article>
+        <article class="course" style="--i:3">
+          <div class="thumb t-navy"><span>字</span></div>
+          <div class="cbody">
+            <h3>Китайский</h3>
+            <p>Иероглифы и разговор, HSK 1–4.</p>
+            <div class="price"><b>от 2 400 ₽</b> <span>/ занятие</span></div>
+            <a class="btn" href="#calc">Записаться</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="calc" id="calc">
+        <span class="tag">Калькулятор</span>
+        <h2>Рассчитайте стоимость курса</h2>
+
+        <div class="calc-grid">
+          <div>
+            <div class="lbl">Длительность занятия</div>
+            <div class="pills" id="pills">
+              <button type="button" class="pill" data-k="0.75">45 мин</button>
+              <button type="button" class="pill on" data-k="1">60 мин</button>
+              <button type="button" class="pill" data-k="1.5">90 мин</button>
+            </div>
+
+            <div class="lbl cnt">Количество занятий: <span id="cnt">12</span></div>
+            <input type="range" id="range" min="8" max="15" step="1" value="12" aria-label="Количество занятий">
+            <div class="minmax"><span>8</span><span>15</span></div>
+          </div>
+
+          <div>
+            <div class="lbl">Тариф</div>
+            <div class="tariffs" id="tariffs">
+              <button type="button" class="tariff" data-k="0.9"><b>Выгодный</b><span>Дешевле всех. Без отмен и переносов.</span></button>
+              <button type="button" class="tariff on" data-k="1.2"><b>Комфортный</b><span>Дороже, занятия можно отменять.</span></button>
+              <button type="button" class="tariff" data-k="1.5"><b>Усиленный</b><span>Избранные преподаватели и методист.</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="total">
+          <div>
+            <small>Итого за курс</small>
+            <strong id="total">28 800 ₽</strong>
+          </div>
+          <button type="button" class="order" id="order">Записаться на курс</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contacts">
+  <div class="wrap">
+    <div>
+      <a href="index.html" class="logo"><i>Aa</i>Языковой портал</a>
+      <div class="tg">Говорите с миром на его языке</div>
+    </div>
+    <div><h4>Адрес</h4><p>г. Боровичи,<br>Ленинградская, 99</p></div>
+    <div><h4>Телефон</h4><p>+7 (XXX) XXX-XX-XX</p></div>
+    <div><h4>E-mail</h4><p>[email]@[домен].ru</p></div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
