@@ -19,7 +19,7 @@
       <a href="kursy.html" class="act">Курсы</a>
       <a href="index.html#reviews">Отзывы</a>
       <a href="#contacts">Контакты</a>
-      <a href="#calc" class="btn btn-sm">Записаться</a>
+      <a href="signup.html" class="btn btn-sm">Записаться</a>
     </nav>
     <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -38,7 +38,7 @@
             <h3>Английский</h3>
             <p>Разговорный и деловой, подготовка к экзаменам.</p>
             <div class="price"><b>от 1 900 ₽</b> <span>/ занятие</span></div>
-            <a class="btn" href="#calc">Записаться</a>
+            <a class="btn" href="signup.html?course=1">Записаться</a>
           </div>
         </article>
         <article class="course" style="--i:1">
@@ -47,7 +47,7 @@
             <h3>Немецкий</h3>
             <p>С нуля до B2, для учёбы и работы в Германии.</p>
             <div class="price"><b>от 2 100 ₽</b> <span>/ занятие</span></div>
-            <a class="btn" href="#calc">Записаться</a>
+            <a class="btn" href="signup.html?course=3">Записаться</a>
           </div>
         </article>
         <article class="course" style="--i:2">
@@ -56,7 +56,7 @@
             <h3>Испанский</h3>
             <p>Живая речь, путешествия и общение.</p>
             <div class="price"><b>от 1 800 ₽</b> <span>/ занятие</span></div>
-            <a class="btn" href="#calc">Записаться</a>
+            <a class="btn" href="signup.html?course=4">Записаться</a>
           </div>
         </article>
         <article class="course" style="--i:3">
@@ -65,7 +65,7 @@
             <h3>Китайский</h3>
             <p>Иероглифы и разговор, HSK 1–4.</p>
             <div class="price"><b>от 2 400 ₽</b> <span>/ занятие</span></div>
-            <a class="btn" href="#calc">Записаться</a>
+            <a class="btn" href="signup.html?course=5">Записаться</a>
           </div>
         </article>
       </div>
@@ -76,24 +76,28 @@
 
         <div class="calc-grid">
           <div>
-            <div class="lbl">Длительность занятия</div>
-            <div class="pills" id="pills">
-              <button type="button" class="pill" data-k="0.75">45 мин</button>
-              <button type="button" class="pill on" data-k="1">60 мин</button>
-              <button type="button" class="pill" data-k="1.5">90 мин</button>
+            <div class="lbl" id="l-dur">Длительность занятия</div>
+            <input type="hidden" id="duration" value="60">
+            <div class="pills" id="pills" role="group" aria-labelledby="l-dur">
+              <button type="button" class="pill" data-v="45">45 мин</button>
+              <button type="button" class="pill on" data-v="60">60 мин</button>
+              <button type="button" class="pill" data-v="90">90 мин</button>
             </div>
 
-            <div class="lbl cnt">Количество занятий: <span id="cnt">12</span></div>
-            <input type="range" id="range" min="8" max="15" step="1" value="12" aria-label="Количество занятий">
-            <div class="minmax"><span>8</span><span>15</span></div>
+            <label class="lbl cnt" for="count">Количество занятий</label>
+            <div class="stepper">
+              <button type="button" id="minus" aria-label="Меньше">−</button>
+              <input type="number" id="count" min="1" max="99" value="8" inputmode="numeric">
+              <button type="button" id="plus" aria-label="Больше">+</button>
+            </div>
           </div>
 
           <div>
             <div class="lbl">Тариф</div>
-            <div class="tariffs" id="tariffs">
-              <button type="button" class="tariff" data-k="0.9"><b>Выгодный</b><span>Дешевле всех. Без отмен и переносов.</span></button>
-              <button type="button" class="tariff on" data-k="1.2"><b>Комфортный</b><span>Дороже, занятия можно отменять.</span></button>
-              <button type="button" class="tariff" data-k="1.5"><b>Усиленный</b><span>Избранные преподаватели и методист.</span></button>
+            <div class="tariffs">
+              <label class="tariff"><input type="radio" name="tariff" value="value"><b>Выгодный</b><span>Дешевле всех. Без отмен и переносов.</span></label>
+              <label class="tariff"><input type="radio" name="tariff" value="comfort" checked><b>Комфортный</b><span>Дороже, занятия можно отменять.</span></label>
+              <label class="tariff"><input type="radio" name="tariff" value="power"><b>Усиленный</b><span>Избранные преподаватели и методист.</span></label>
             </div>
           </div>
         </div>
@@ -101,9 +105,10 @@
         <div class="total">
           <div>
             <small>Итого за курс</small>
-            <strong id="total">28 800 ₽</strong>
+            <strong id="total">15 120 ₽</strong>
+            <small id="note">1 890 ₽ за занятие · 1400 × 8 × 1.35</small>
           </div>
-          <button type="button" class="order" id="order">Записаться на курс</button>
+          <a class="order" href="signup.html">Записаться на курс</a>
         </div>
       </div>
     </div>
@@ -122,6 +127,7 @@
   </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/main.js"></script>
+<script src="js/calc.js"></script>
 </body>
 </html>

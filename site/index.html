@@ -19,7 +19,7 @@
       <a href="kursy.html">Курсы</a>
       <a href="#reviews">Отзывы</a>
       <a href="#contacts">Контакты</a>
-      <a href="#signup" class="btn btn-sm">Записаться</a>
+      <a href="signup.html" class="btn btn-sm">Записаться</a>
     </nav>
     <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
@@ -43,7 +43,7 @@
         <span class="tag">Языковая школа онлайн и офлайн</span>
         <h1>Говорите с<br>миром<br><span class="hl">на его<br>языке</span></h1>
         <p class="lead">Живые уроки с преподавателями, которые сами<br>говорят на языке каждый день.</p>
-        <a href="#signup" class="btn btn-lg">Записаться на бесплатный урок →</a>
+        <a href="signup.html" class="btn btn-lg">Записаться на бесплатный урок →</a>
       </div>
       <div class="art">
         <div class="arch"></div>
@@ -71,24 +71,38 @@
     <div class="wrap">
       <span class="tag">Отзывы</span>
       <h2>Что говорят ученики</h2>
-      <div class="cards" id="revs">
-        <div class="card rev">
-          <div class="who"><div class="av" style="background:var(--lime);color:var(--navy)">АК</div><div><b>Анна Крылова</b><span>Английский · Комфортный</span></div></div>
-          <q>«Через три месяца впервые поговорила с коллегами из Лондона без перевода. Очень живые уроки.»</q>
+      <div class="slider" aria-roledescription="carousel" aria-label="Отзывы учеников">
+        <div class="slider__viewport">
+          <div class="slider__track">
+          <article class="slide">
+            <div class="card rev on">
+              <div class="who"><div class="av" style="background:var(--lime);color:var(--navy)">АК</div><div><b>Анна Крылова</b><span>Английский · Комфортный</span></div></div>
+              <q>«Через три месяца впервые поговорила с коллегами из Лондона без перевода. Очень живые уроки.»</q>
+            </div>
+          </article>
+          <article class="slide">
+            <div class="card rev on">
+              <div class="who"><div class="av" style="background:var(--orange);color:#fff">МС</div><div><b>Максим Соколов</b><span>Немецкий · Усиленный</span></div></div>
+              <q>«Методист составил план под мою цель. Сдал экзамен с первого раза.»</q>
+            </div>
+          </article>
+          <article class="slide">
+            <div class="card rev on">
+              <div class="who"><div class="av" style="background:#E9E6FB;color:var(--purple)">ЕП</div><div><b>Елена Попова</b><span>Испанский · Выгодный</span></div></div>
+              <q>«Группа из семи человек, никто не стесняется говорить. Цена приятно удивила.»</q>
+            </div>
+          </article>
+          </div>
         </div>
-        <div class="card rev on">
-          <div class="who"><div class="av" style="background:var(--orange);color:#fff">МС</div><div><b>Максим Соколов</b><span>Немецкий · Усиленный</span></div></div>
-          <q>«Методист составил план под мою цель. Сдал экзамен с первого раза.»</q>
+        <div class="pager">
+          <button class="arr slider__prev" aria-label="Предыдущий отзыв">←</button>
+          <div class="dots">
+            <button class="slider__dot active" aria-label="Отзыв 1"></button>
+            <button class="slider__dot" aria-label="Отзыв 2"></button>
+            <button class="slider__dot" aria-label="Отзыв 3"></button>
+          </div>
+          <button class="arr slider__next" aria-label="Следующий отзыв">→</button>
         </div>
-        <div class="card rev">
-          <div class="who"><div class="av" style="background:#E9E6FB;color:var(--purple)">ЕП</div><div><b>Елена Попова</b><span>Испанский · Выгодный</span></div></div>
-          <q>«Группа из семи человек, никто не стесняется говорить. Цена приятно удивила.»</q>
-        </div>
-      </div>
-      <div class="pager">
-        <button class="arr" id="prev" aria-label="Назад">←</button>
-        <div class="dots"><i></i><i class="on"></i><i></i></div>
-        <button class="arr" id="next" aria-label="Вперёд">→</button>
       </div>
     </div>
   </section>
@@ -97,7 +111,7 @@
     <div class="wrap">
       <div class="cta">
         <h2>Первый урок<br>бесплатно.<br>Попробуйте сами.</h2>
-        <a href="#signup" class="btn btn-dark">Записаться на бесплатный урок</a>
+        <a href="signup.html" class="btn btn-dark">Записаться на бесплатный урок</a>
       </div>
     </div>
   </section>
@@ -115,6 +129,7 @@
   </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/main.js"></script>
+<script src="js/slider.js"></script>
 </body>
 </html>

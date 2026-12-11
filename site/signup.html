@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Запись — Языковой портал</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="index.html" class="logo"><i>Aa</i>Языковой портал</a>
+    <nav id="nav">
+      <a href="index.html">Главная</a>
+      <a href="kursy.html">Курсы</a>
+      <a href="index.html#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+      <a href="signup.html" class="btn btn-sm">Записаться</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="pg">
+    <div class="wrap">
+      <span class="tag">Запись</span>
+      <h1>Запись на бесплатный урок</h1>
+
+      <div class="form-card">
+        <form id="signup" novalidate>
+          <div class="field">
+            <label for="fio">ФИО <i>*</i></label>
+            <input id="fio" name="fio" type="text" required placeholder="Иванов Иван Иванович" autocomplete="name">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон <i>*</i></label>
+            <input id="phone" name="phone" type="tel" required placeholder="+7(___)-___-__-__" autocomplete="tel" inputmode="tel">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">Электронная почта <i>*</i></label>
+            <input id="email" name="email" type="email" required placeholder="you@example.ru" autocomplete="email">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="course">Курс <i>*</i></label>
+            <select id="course" name="course" required>
+              <option value="">— выберите курс —</option>
+              <option value="1">Английский · Общий</option>
+              <option value="2">Английский · Разговорный</option>
+              <option value="3">Немецкий · Старт</option>
+              <option value="4">Испанский · Интенсив</option>
+              <option value="5">Китайский · HSK 1</option>
+            </select>
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label class="check" for="agree"><input id="agree" name="agree" type="checkbox" required><span>Согласен на обработку персональных данных</span></label>
+            <p class="field__error" role="alert"></p>
+          </div>
+          <button type="submit" class="btn btn-lg">Записаться</button>
+          <p class="form-ok" id="ok" role="status" hidden></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contacts">
+  <div class="wrap">
+    <div>
+      <a href="index.html" class="logo"><i>Aa</i>Языковой портал</a>
+      <div class="tg">Говорите с миром на его языке</div>
+    </div>
+    <div><h4>Адрес</h4><p>г. Боровичи,<br>Ленинградская, 99</p></div>
+    <div><h4>Телефон</h4><p>+7 (XXX) XXX-XX-XX</p></div>
+    <div><h4>E-mail</h4><p>[email]@[домен].ru</p></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/validate.js"></script>
+</body>
+</html>
